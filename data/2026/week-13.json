@@ -1,0 +1,140 @@
+{
+  "season": 2026,
+  "week": 13,
+  "matchups": [
+    {
+      "teams": [
+        {
+          "username": "spoderdude",
+          "team_name": "Spoderdude",
+          "score": 82.66,
+          "record": {
+            "wins": 4,
+            "losses": 10
+          },
+          "result": "loss"
+        },
+        {
+          "username": "wyatt545454",
+          "team_name": "plz win",
+          "score": 105.66,
+          "record": {
+            "wins": 8,
+            "losses": 6
+          },
+          "result": "win"
+        }
+      ],
+      "margin": 23.0,
+      "winner": "wyatt545454"
+    },
+    {
+      "teams": [
+        {
+          "username": "AGarza509",
+          "team_name": "RIPMyDitka",
+          "score": 84.2,
+          "record": {
+            "wins": 6,
+            "losses": 8
+          },
+          "result": "loss"
+        },
+        {
+          "username": "SlikkNuttington",
+          "team_name": "George DUBYA Busherton",
+          "score": 93.98,
+          "record": {
+            "wins": 9,
+            "losses": 5
+          },
+          "badges": [
+            "Current Champ"
+          ],
+          "result": "win"
+        }
+      ],
+      "margin": 9.78,
+      "winner": "SlikkNuttington"
+    },
+    {
+      "teams": [
+        {
+          "username": "lukeypooky9",
+          "team_name": "HurtsDonut?",
+          "score": 72.48,
+          "record": {
+            "wins": 7,
+            "losses": 7
+          },
+          "result": "loss"
+        },
+        {
+          "username": "dman98312",
+          "team_name": "The Sex Panthers",
+          "score": 103.12,
+          "record": {
+            "wins": 7,
+            "losses": 7
+          },
+          "result": "win"
+        }
+      ],
+      "margin": 30.64,
+      "winner": "dman98312"
+    },
+    {
+      "teams": [
+        {
+          "username": "jakebuddyy",
+          "team_name": "Im Gonna Plumb",
+          "score": 96.64,
+          "record": {
+            "wins": 8,
+            "losses": 6
+          },
+          "result": "loss"
+        },
+        {
+          "username": "Sauuuuucy",
+          "team_name": "CTE",
+          "score": 98.72,
+          "record": {
+            "wins": 6,
+            "losses": 8
+          },
+          "result": "win"
+        }
+      ],
+      "margin": 2.08,
+      "winner": "Sauuuuucy"
+    },
+    {
+      "teams": [
+        {
+          "username": "ZachTodd94",
+          "team_name": "McConkey’s Donkeys",
+          "score": 127.22,
+          "record": {
+            "wins": 7,
+            "losses": 7
+          },
+          "result": "win"
+        },
+        {
+          "username": "ChrisThies",
+          "team_name": "Top Dawg",
+          "score": 118.86,
+          "result": "loss",
+          "record": {
+            "wins": 8,
+            "losses": 6
+          }
+        }
+      ],
+      "margin": 8.36,
+      "winner": "ZachTodd94"
+    }
+  ],
+  "source": "data/2026/week-13.json"
+}

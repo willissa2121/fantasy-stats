@@ -26,17 +26,17 @@
       "last_season": 2026,
       "latest_team": "RIPMyDitka",
       "career": {
-        "gp": 119,
-        "wins": 56,
-        "losses": 63,
+        "gp": 123,
+        "wins": 58,
+        "losses": 65,
         "ties": 0,
-        "record": "56-63",
-        "win_pct": 0.471,
-        "pf": 12747.26,
-        "pa": 12604.7,
-        "ppg": 107.12,
-        "papg": 105.92,
-        "diff": 1.2,
+        "record": "58-65",
+        "win_pct": 0.472,
+        "pf": 13178.56,
+        "pa": 13045.98,
+        "ppg": 107.14,
+        "papg": 106.06,
+        "diff": 1.08,
         "high": 167.44,
         "low": 54.24
       },
@@ -178,17 +178,17 @@
           "team": "SuckMyDitka"
         },
         {
-          "gp": 10,
-          "wins": 4,
-          "losses": 6,
+          "gp": 14,
+          "wins": 6,
+          "losses": 8,
           "ties": 0,
-          "record": "4-6",
-          "win_pct": 0.4,
-          "pf": 1098.96,
-          "pa": 1088.32,
-          "ppg": 109.9,
-          "papg": 108.83,
-          "diff": 1.06,
+          "record": "6-8",
+          "win_pct": 0.429,
+          "pf": 1530.26,
+          "pa": 1529.6,
+          "ppg": 109.3,
+          "papg": 109.26,
+          "diff": 0.05,
           "high": 167.44,
           "low": 61.5,
           "season": 2026,
@@ -207,17 +207,17 @@
       "last_season": 2026,
       "latest_team": "George DUBYA Busherton",
       "career": {
-        "gp": 119,
-        "wins": 60,
+        "gp": 123,
+        "wins": 64,
         "losses": 59,
         "ties": 0,
-        "record": "60-59",
-        "win_pct": 0.504,
-        "pf": 12592.16,
-        "pa": 12283.0,
-        "ppg": 105.82,
-        "papg": 103.22,
-        "diff": 2.6,
+        "record": "64-59",
+        "win_pct": 0.52,
+        "pf": 13028.78,
+        "pa": 12670.72,
+        "ppg": 105.93,
+        "papg": 103.01,
+        "diff": 2.91,
         "high": 172.3,
         "low": 49.24
       },
@@ -359,17 +359,17 @@
           "team": "George DUBYA Busherton"
         },
         {
-          "gp": 10,
-          "wins": 5,
+          "gp": 14,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "record": "5-5",
-          "win_pct": 0.5,
-          "pf": 1031.62,
-          "pa": 1006.28,
-          "ppg": 103.16,
-          "papg": 100.63,
-          "diff": 2.53,
+          "record": "9-5",
+          "win_pct": 0.643,
+          "pf": 1468.24,
+          "pa": 1394.0,
+          "ppg": 104.87,
+          "papg": 99.57,
+          "diff": 5.3,
           "high": 154.02,
           "low": 64.26,
           "season": 2026,
@@ -388,17 +388,17 @@
       "last_season": 2026,
       "latest_team": "Im Gonna Plumb",
       "career": {
-        "gp": 119,
-        "wins": 56,
-        "losses": 63,
+        "gp": 123,
+        "wins": 57,
+        "losses": 66,
         "ties": 0,
-        "record": "56-63",
-        "win_pct": 0.471,
-        "pf": 12252.32,
-        "pa": 12408.48,
-        "ppg": 102.96,
-        "papg": 104.27,
-        "diff": -1.31,
+        "record": "57-66",
+        "win_pct": 0.463,
+        "pf": 12679.68,
+        "pa": 12838.64,
+        "ppg": 103.09,
+        "papg": 104.38,
+        "diff": -1.29,
         "high": 156.68,
         "low": 51.1
       },
@@ -540,18 +540,18 @@
           "team": "Im Gonna Plumb"
         },
         {
-          "gp": 10,
-          "wins": 7,
-          "losses": 3,
+          "gp": 14,
+          "wins": 8,
+          "losses": 6,
           "ties": 0,
-          "record": "7-3",
-          "win_pct": 0.7,
-          "pf": 1180.9,
-          "pa": 1026.9,
-          "ppg": 118.09,
-          "papg": 102.69,
-          "diff": 15.4,
-          "high": 147.64,
+          "record": "8-6",
+          "win_pct": 0.571,
+          "pf": 1608.26,
+          "pa": 1457.06,
+          "ppg": 114.88,
+          "papg": 104.08,
+          "diff": 10.8,
+          "high": 149.84,
           "low": 65.56,
           "season": 2026,
           "team": "Im Gonna Plumb"
@@ -569,17 +569,17 @@
       "last_season": 2026,
       "latest_team": "HurtsDonut?",
       "career": {
-        "gp": 119,
-        "wins": 69,
-        "losses": 50,
+        "gp": 123,
+        "wins": 70,
+        "losses": 53,
         "ties": 0,
-        "record": "69-50",
-        "win_pct": 0.58,
-        "pf": 12805.78,
-        "pa": 12680.5,
-        "ppg": 107.61,
-        "papg": 106.56,
-        "diff": 1.05,
+        "record": "70-53",
+        "win_pct": 0.569,
+        "pf": 13207.36,
+        "pa": 13172.36,
+        "ppg": 107.38,
+        "papg": 107.09,
+        "diff": 0.28,
         "high": 165.28,
         "low": 52.78
       },
@@ -721,19 +721,19 @@
           "team": "First to Worst"
         },
         {
-          "gp": 10,
-          "wins": 6,
-          "losses": 4,
+          "gp": 14,
+          "wins": 7,
+          "losses": 7,
           "ties": 0,
-          "record": "6-4",
-          "win_pct": 0.6,
-          "pf": 1108.9,
-          "pa": 1185.92,
-          "ppg": 110.89,
-          "papg": 118.59,
-          "diff": -7.7,
+          "record": "7-7",
+          "win_pct": 0.5,
+          "pf": 1510.48,
+          "pa": 1677.78,
+          "ppg": 107.89,
+          "papg": 119.84,
+          "diff": -11.95,
           "high": 150.5,
-          "low": 83.3,
+          "low": 72.48,
           "season": 2026,
           "team": "HurtsDonut?"
         }
@@ -750,17 +750,17 @@
       "last_season": 2026,
       "latest_team": "Spoderdude",
       "career": {
-        "gp": 119,
-        "wins": 62,
-        "losses": 57,
+        "gp": 123,
+        "wins": 64,
+        "losses": 59,
         "ties": 0,
-        "record": "62-57",
-        "win_pct": 0.521,
-        "pf": 12597.92,
-        "pa": 12391.12,
-        "ppg": 105.86,
-        "papg": 104.13,
-        "diff": 1.74,
+        "record": "64-59",
+        "win_pct": 0.52,
+        "pf": 13061.28,
+        "pa": 12810.86,
+        "ppg": 106.19,
+        "papg": 104.15,
+        "diff": 2.04,
         "high": 197.18,
         "low": 60.32
       },
@@ -902,19 +902,19 @@
           "team": "Spoderdude"
         },
         {
-          "gp": 10,
-          "wins": 2,
-          "losses": 8,
+          "gp": 14,
+          "wins": 4,
+          "losses": 10,
           "ties": 0,
-          "record": "2-8",
-          "win_pct": 0.2,
-          "pf": 1094.78,
-          "pa": 1067.68,
-          "ppg": 109.48,
-          "papg": 106.77,
-          "diff": 2.71,
+          "record": "4-10",
+          "win_pct": 0.286,
+          "pf": 1558.14,
+          "pa": 1487.42,
+          "ppg": 111.3,
+          "papg": 106.24,
+          "diff": 5.05,
           "high": 197.18,
-          "low": 83.56,
+          "low": 82.66,
           "season": 2026,
           "team": "Spoderdude"
         }
@@ -931,17 +931,17 @@
       "last_season": 2026,
       "latest_team": "plz win",
       "career": {
-        "gp": 119,
-        "wins": 73,
-        "losses": 46,
+        "gp": 123,
+        "wins": 74,
+        "losses": 49,
         "ties": 0,
-        "record": "73-46",
-        "win_pct": 0.613,
-        "pf": 12965.56,
-        "pa": 12232.84,
-        "ppg": 108.95,
-        "papg": 102.8,
-        "diff": 6.16,
+        "record": "74-49",
+        "win_pct": 0.602,
+        "pf": 13331.04,
+        "pa": 12629.76,
+        "ppg": 108.38,
+        "papg": 102.68,
+        "diff": 5.7,
         "high": 192.44,
         "low": 48.54
       },
@@ -1083,19 +1083,19 @@
           "team": "plz win"
         },
         {
-          "gp": 10,
-          "wins": 7,
-          "losses": 3,
+          "gp": 14,
+          "wins": 8,
+          "losses": 6,
           "ties": 0,
-          "record": "7-3",
-          "win_pct": 0.7,
-          "pf": 1117.28,
-          "pa": 1030.18,
-          "ppg": 111.73,
-          "papg": 103.02,
-          "diff": 8.71,
+          "record": "8-6",
+          "win_pct": 0.571,
+          "pf": 1482.76,
+          "pa": 1427.1,
+          "ppg": 105.91,
+          "papg": 101.94,
+          "diff": 3.98,
           "high": 167.78,
-          "low": 92.88,
+          "low": 80.14,
           "season": 2026,
           "team": "plz win"
         }
@@ -1112,17 +1112,17 @@
       "last_season": 2026,
       "latest_team": "McConkey’s Donkeys",
       "career": {
-        "gp": 119,
-        "wins": 64,
-        "losses": 55,
+        "gp": 123,
+        "wins": 65,
+        "losses": 58,
         "ties": 0,
-        "record": "64-55",
-        "win_pct": 0.538,
-        "pf": 12481.06,
-        "pa": 12382.46,
-        "ppg": 104.88,
-        "papg": 104.05,
-        "diff": 0.83,
+        "record": "65-58",
+        "win_pct": 0.528,
+        "pf": 12907.44,
+        "pa": 12862.76,
+        "ppg": 104.94,
+        "papg": 104.58,
+        "diff": 0.36,
         "high": 161.02,
         "low": 46.88
       },
@@ -1264,18 +1264,18 @@
           "team": "McConkey’s Donkeys"
         },
         {
-          "gp": 10,
-          "wins": 6,
-          "losses": 4,
+          "gp": 14,
+          "wins": 7,
+          "losses": 7,
           "ties": 0,
-          "record": "6-4",
-          "win_pct": 0.6,
-          "pf": 977.82,
-          "pa": 992.72,
-          "ppg": 97.78,
-          "papg": 99.27,
-          "diff": -1.49,
-          "high": 110.82,
+          "record": "7-7",
+          "win_pct": 0.5,
+          "pf": 1404.2,
+          "pa": 1473.02,
+          "ppg": 100.3,
+          "papg": 105.22,
+          "diff": -4.92,
+          "high": 127.22,
           "low": 79.08,
           "season": 2026,
           "team": "McConkey’s Donkeys"
@@ -1293,17 +1293,17 @@
       "last_season": 2026,
       "latest_team": "The Sex Panthers",
       "career": {
-        "gp": 105,
-        "wins": 53,
-        "losses": 52,
+        "gp": 109,
+        "wins": 56,
+        "losses": 53,
         "ties": 0,
-        "record": "53-52",
-        "win_pct": 0.505,
-        "pf": 11145.52,
-        "pa": 10972.9,
-        "ppg": 106.15,
-        "papg": 104.5,
-        "diff": 1.64,
+        "record": "56-53",
+        "win_pct": 0.514,
+        "pf": 11584.66,
+        "pa": 11344.04,
+        "ppg": 106.28,
+        "papg": 104.07,
+        "diff": 2.21,
         "high": 185.72,
         "low": 58.1
       },
@@ -1428,17 +1428,17 @@
           "team": "The Sex Panthers"
         },
         {
-          "gp": 10,
-          "wins": 4,
-          "losses": 6,
+          "gp": 14,
+          "wins": 7,
+          "losses": 7,
           "ties": 0,
-          "record": "4-6",
-          "win_pct": 0.4,
-          "pf": 1052.6,
-          "pa": 1143.04,
-          "ppg": 105.26,
-          "papg": 114.3,
-          "diff": -9.04,
+          "record": "7-7",
+          "win_pct": 0.5,
+          "pf": 1491.74,
+          "pa": 1514.18,
+          "ppg": 106.55,
+          "papg": 108.16,
+          "diff": -1.6,
           "high": 135.02,
           "low": 68.5,
           "season": 2026,
@@ -1593,6 +1593,136 @@
       ]
     },
     {
+      "id": "chris",
+      "name": "Chris",
+      "aliases": [
+        "chris",
+        "ChrisThies"
+      ],
+      "first_season": 2021,
+      "last_season": 2026,
+      "latest_team": "Top Dawg",
+      "career": {
+        "gp": 83,
+        "wins": 42,
+        "losses": 41,
+        "ties": 0,
+        "record": "42-41",
+        "win_pct": 0.506,
+        "pf": 8942.84,
+        "pa": 8734.06,
+        "ppg": 107.75,
+        "papg": 105.23,
+        "diff": 2.52,
+        "high": 187.82,
+        "low": 46.38
+      },
+      "seasons": [
+        {
+          "gp": 14,
+          "wins": 3,
+          "losses": 11,
+          "ties": 0,
+          "record": "3-11",
+          "win_pct": 0.214,
+          "pf": 1350.78,
+          "pa": 1569.84,
+          "ppg": 96.48,
+          "papg": 112.13,
+          "diff": -15.65,
+          "high": 134.78,
+          "low": 74.44,
+          "season": 2021,
+          "team": "Metcalf Magic"
+        },
+        {
+          "gp": 14,
+          "wins": 12,
+          "losses": 2,
+          "ties": 0,
+          "record": "12-2",
+          "win_pct": 0.857,
+          "pf": 1778.56,
+          "pa": 1412.82,
+          "ppg": 127.04,
+          "papg": 100.92,
+          "diff": 26.12,
+          "high": 187.82,
+          "low": 86.88,
+          "season": 2022,
+          "team": "Metcalf Mojo"
+        },
+        {
+          "gp": 14,
+          "wins": 9,
+          "losses": 5,
+          "ties": 0,
+          "record": "9-5",
+          "win_pct": 0.643,
+          "pf": 1451.8,
+          "pa": 1364.7,
+          "ppg": 103.7,
+          "papg": 97.48,
+          "diff": 6.22,
+          "high": 139.6,
+          "low": 83.84,
+          "season": 2023,
+          "team": "Metcalf Mojo"
+        },
+        {
+          "gp": 14,
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "record": "5-9",
+          "win_pct": 0.357,
+          "pf": 1522.4,
+          "pa": 1466.78,
+          "ppg": 108.74,
+          "papg": 104.77,
+          "diff": 3.97,
+          "high": 155.66,
+          "low": 70.88,
+          "season": 2024,
+          "team": "Dad Bod Era"
+        },
+        {
+          "gp": 13,
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "record": "5-8",
+          "win_pct": 0.385,
+          "pf": 1293.74,
+          "pa": 1405.12,
+          "ppg": 99.52,
+          "papg": 108.09,
+          "diff": -8.57,
+          "high": 138.98,
+          "low": 46.38,
+          "season": 2025,
+          "team": "Top Dawg"
+        },
+        {
+          "gp": 14,
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "record": "8-6",
+          "win_pct": 0.571,
+          "pf": 1545.56,
+          "pa": 1514.8,
+          "ppg": 110.4,
+          "papg": 108.2,
+          "diff": 2.2,
+          "high": 156.78,
+          "low": 59.28,
+          "season": 2026,
+          "team": "Top Dawg"
+        }
+      ]
+    },
+    {
       "id": "jesse",
       "name": "Jesse",
       "aliases": [
@@ -1722,136 +1852,6 @@
       ]
     },
     {
-      "id": "chris",
-      "name": "Chris",
-      "aliases": [
-        "chris",
-        "ChrisThies"
-      ],
-      "first_season": 2021,
-      "last_season": 2026,
-      "latest_team": "Top Dawg",
-      "career": {
-        "gp": 79,
-        "wins": 40,
-        "losses": 39,
-        "ties": 0,
-        "record": "40-39",
-        "win_pct": 0.506,
-        "pf": 8493.58,
-        "pa": 8293.3,
-        "ppg": 107.51,
-        "papg": 104.98,
-        "diff": 2.54,
-        "high": 187.82,
-        "low": 46.38
-      },
-      "seasons": [
-        {
-          "gp": 14,
-          "wins": 3,
-          "losses": 11,
-          "ties": 0,
-          "record": "3-11",
-          "win_pct": 0.214,
-          "pf": 1350.78,
-          "pa": 1569.84,
-          "ppg": 96.48,
-          "papg": 112.13,
-          "diff": -15.65,
-          "high": 134.78,
-          "low": 74.44,
-          "season": 2021,
-          "team": "Metcalf Magic"
-        },
-        {
-          "gp": 14,
-          "wins": 12,
-          "losses": 2,
-          "ties": 0,
-          "record": "12-2",
-          "win_pct": 0.857,
-          "pf": 1778.56,
-          "pa": 1412.82,
-          "ppg": 127.04,
-          "papg": 100.92,
-          "diff": 26.12,
-          "high": 187.82,
-          "low": 86.88,
-          "season": 2022,
-          "team": "Metcalf Mojo"
-        },
-        {
-          "gp": 14,
-          "wins": 9,
-          "losses": 5,
-          "ties": 0,
-          "record": "9-5",
-          "win_pct": 0.643,
-          "pf": 1451.8,
-          "pa": 1364.7,
-          "ppg": 103.7,
-          "papg": 97.48,
-          "diff": 6.22,
-          "high": 139.6,
-          "low": 83.84,
-          "season": 2023,
-          "team": "Metcalf Mojo"
-        },
-        {
-          "gp": 14,
-          "wins": 5,
-          "losses": 9,
-          "ties": 0,
-          "record": "5-9",
-          "win_pct": 0.357,
-          "pf": 1522.4,
-          "pa": 1466.78,
-          "ppg": 108.74,
-          "papg": 104.77,
-          "diff": 3.97,
-          "high": 155.66,
-          "low": 70.88,
-          "season": 2024,
-          "team": "Dad Bod Era"
-        },
-        {
-          "gp": 13,
-          "wins": 5,
-          "losses": 8,
-          "ties": 0,
-          "record": "5-8",
-          "win_pct": 0.385,
-          "pf": 1293.74,
-          "pa": 1405.12,
-          "ppg": 99.52,
-          "papg": 108.09,
-          "diff": -8.57,
-          "high": 138.98,
-          "low": 46.38,
-          "season": 2025,
-          "team": "Top Dawg"
-        },
-        {
-          "gp": 10,
-          "wins": 6,
-          "losses": 4,
-          "ties": 0,
-          "record": "6-4",
-          "win_pct": 0.6,
-          "pf": 1096.3,
-          "pa": 1074.04,
-          "ppg": 109.63,
-          "papg": 107.4,
-          "diff": 2.23,
-          "high": 149.94,
-          "low": 59.28,
-          "season": 2026,
-          "team": "Top Dawg"
-        }
-      ]
-    },
-    {
       "id": "kelly",
       "name": "Kelly",
       "aliases": [
@@ -1964,6 +1964,85 @@
       ]
     },
     {
+      "id": "david",
+      "name": "David",
+      "aliases": [
+        "david",
+        "Sauuuuucy"
+      ],
+      "first_season": 2024,
+      "last_season": 2026,
+      "latest_team": "CTE",
+      "career": {
+        "gp": 41,
+        "wins": 23,
+        "losses": 18,
+        "ties": 0,
+        "record": "23-18",
+        "win_pct": 0.561,
+        "pf": 4385.62,
+        "pa": 4300.62,
+        "ppg": 106.97,
+        "papg": 104.89,
+        "diff": 2.07,
+        "high": 145.06,
+        "low": 66.36
+      },
+      "seasons": [
+        {
+          "gp": 14,
+          "wins": 10,
+          "losses": 4,
+          "ties": 0,
+          "record": "10-4",
+          "win_pct": 0.714,
+          "pf": 1512.26,
+          "pa": 1379.32,
+          "ppg": 108.02,
+          "papg": 98.52,
+          "diff": 9.5,
+          "high": 132.6,
+          "low": 73.12,
+          "season": 2024,
+          "team": "Mother Tucker"
+        },
+        {
+          "gp": 13,
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "record": "7-6",
+          "win_pct": 0.538,
+          "pf": 1511.12,
+          "pa": 1434.38,
+          "ppg": 116.24,
+          "papg": 110.34,
+          "diff": 5.9,
+          "high": 145.06,
+          "low": 90.18,
+          "season": 2025,
+          "team": "Team Sauuuuucy"
+        },
+        {
+          "gp": 14,
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "record": "6-8",
+          "win_pct": 0.429,
+          "pf": 1362.24,
+          "pa": 1486.92,
+          "ppg": 97.3,
+          "papg": 106.21,
+          "diff": -8.91,
+          "high": 136.44,
+          "low": 66.36,
+          "season": 2026,
+          "team": "CTE"
+        }
+      ]
+    },
+    {
       "id": "steve",
       "name": "Steve",
       "aliases": [
@@ -2038,85 +2117,6 @@
           "low": 65.44,
           "season": 2020,
           "team": "Auto Draft"
-        }
-      ]
-    },
-    {
-      "id": "david",
-      "name": "David",
-      "aliases": [
-        "david",
-        "Sauuuuucy"
-      ],
-      "first_season": 2024,
-      "last_season": 2026,
-      "latest_team": "CTE",
-      "career": {
-        "gp": 37,
-        "wins": 20,
-        "losses": 17,
-        "ties": 0,
-        "record": "20-17",
-        "win_pct": 0.541,
-        "pf": 3922.88,
-        "pa": 3857.28,
-        "ppg": 106.02,
-        "papg": 104.25,
-        "diff": 1.77,
-        "high": 145.06,
-        "low": 66.36
-      },
-      "seasons": [
-        {
-          "gp": 14,
-          "wins": 10,
-          "losses": 4,
-          "ties": 0,
-          "record": "10-4",
-          "win_pct": 0.714,
-          "pf": 1512.26,
-          "pa": 1379.32,
-          "ppg": 108.02,
-          "papg": 98.52,
-          "diff": 9.5,
-          "high": 132.6,
-          "low": 73.12,
-          "season": 2024,
-          "team": "Mother Tucker"
-        },
-        {
-          "gp": 13,
-          "wins": 7,
-          "losses": 6,
-          "ties": 0,
-          "record": "7-6",
-          "win_pct": 0.538,
-          "pf": 1511.12,
-          "pa": 1434.38,
-          "ppg": 116.24,
-          "papg": 110.34,
-          "diff": 5.9,
-          "high": 145.06,
-          "low": 90.18,
-          "season": 2025,
-          "team": "Team Sauuuuucy"
-        },
-        {
-          "gp": 10,
-          "wins": 3,
-          "losses": 7,
-          "ties": 0,
-          "record": "3-7",
-          "win_pct": 0.3,
-          "pf": 899.5,
-          "pa": 1043.58,
-          "ppg": 89.95,
-          "papg": 104.36,
-          "diff": -14.41,
-          "high": 116.42,
-          "low": 66.36,
-          "season": 2026,
-          "team": "CTE"
         }
       ]
     },
@@ -2255,7 +2255,7 @@
   ],
   "stats": {
     "current_season": 2026,
-    "through_week": 10,
+    "through_week": 14,
     "through_weeks": {
       "2018": 14,
       "2019": 13,
@@ -2265,7 +2265,7 @@
       "2023": 14,
       "2024": 14,
       "2025": 13,
-      "2026": 10
+      "2026": 14
     },
     "by_season": {
       "2018": [
@@ -8141,38 +8141,38 @@
             {
               "player_id": "jake",
               "player_name": "Jake",
-              "value": "1180.9",
-              "detail": "10 games · 118.1 PPG"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "1117.3",
-              "detail": "10 games · 111.7 PPG"
-            },
-            {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "1108.9",
-              "detail": "10 games · 110.9 PPG"
-            },
-            {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "1099.0",
-              "detail": "10 games · 109.9 PPG"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "1096.3",
-              "detail": "10 games · 109.6 PPG"
+              "value": "1608.3",
+              "detail": "14 games · 114.9 PPG"
             },
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "1094.8",
-              "detail": "10 games · 109.5 PPG"
+              "value": "1558.1",
+              "detail": "14 games · 111.3 PPG"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "1545.6",
+              "detail": "14 games · 110.4 PPG"
+            },
+            {
+              "player_id": "aj",
+              "player_name": "AJ",
+              "value": "1530.3",
+              "detail": "14 games · 109.3 PPG"
+            },
+            {
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "1510.5",
+              "detail": "14 games · 107.9 PPG"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "1491.7",
+              "detail": "14 games · 106.5 PPG"
             }
           ]
         },
@@ -8184,38 +8184,38 @@
             {
               "player_id": "jake",
               "player_name": "Jake",
-              "value": "118.1",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "111.7",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "110.9",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "109.9",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "109.6",
-              "detail": "10 games"
+              "value": "114.9",
+              "detail": "14 games"
             },
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "109.5",
-              "detail": "10 games"
+              "value": "111.3",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "110.4",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "aj",
+              "player_name": "AJ",
+              "value": "109.3",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "107.9",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "106.5",
+              "detail": "14 games"
             }
           ]
         },
@@ -8243,6 +8243,12 @@
               "detail": "Week 5, 2026 vs Derrick"
             },
             {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "156.8",
+              "detail": "Week 14, 2026 vs Luke"
+            },
+            {
               "player_id": "corey",
               "player_name": "Corey",
               "value": "154.0",
@@ -8253,12 +8259,6 @@
               "player_name": "Luke",
               "value": "150.5",
               "detail": "Week 10, 2026 vs Zach"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "149.9",
-              "detail": "Week 2, 2026 vs Wyatt"
             }
           ]
         },
@@ -8270,38 +8270,38 @@
             {
               "player_id": "david",
               "player_name": "David",
-              "value": "90.0",
-              "detail": "10 games"
+              "value": "97.3",
+              "detail": "14 games"
             },
             {
               "player_id": "zach",
               "player_name": "Zach",
-              "value": "97.8",
-              "detail": "10 games"
+              "value": "100.3",
+              "detail": "14 games"
             },
             {
               "player_id": "corey",
               "player_name": "Corey",
-              "value": "103.2",
-              "detail": "10 games"
+              "value": "104.9",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "105.9",
+              "detail": "14 games"
             },
             {
               "player_id": "derrick",
               "player_name": "Derrick",
-              "value": "105.3",
-              "detail": "10 games"
+              "value": "106.5",
+              "detail": "14 games"
             },
             {
-              "player_id": "scott",
-              "player_name": "Scott",
-              "value": "109.5",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "109.6",
-              "detail": "10 games"
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "107.9",
+              "detail": "14 games"
             }
           ]
         },
@@ -8356,38 +8356,38 @@
             {
               "player_id": "luke",
               "player_name": "Luke",
-              "value": "1185.9",
-              "detail": "118.6 PA/G"
-            },
-            {
-              "player_id": "derrick",
-              "player_name": "Derrick",
-              "value": "1143.0",
-              "detail": "114.3 PA/G"
+              "value": "1677.8",
+              "detail": "119.8 PA/G"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "1088.3",
-              "detail": "108.8 PA/G"
+              "value": "1529.6",
+              "detail": "109.3 PA/G"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
-              "value": "1074.0",
-              "detail": "107.4 PA/G"
+              "value": "1514.8",
+              "detail": "108.2 PA/G"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "1514.2",
+              "detail": "108.2 PA/G"
             },
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "1067.7",
-              "detail": "106.8 PA/G"
+              "value": "1487.4",
+              "detail": "106.2 PA/G"
             },
             {
               "player_id": "david",
               "player_name": "David",
-              "value": "1043.6",
-              "detail": "104.4 PA/G"
+              "value": "1486.9",
+              "detail": "106.2 PA/G"
             }
           ]
         },
@@ -8397,40 +8397,40 @@
           "group": "records",
           "entries": [
             {
-              "player_id": "jake",
-              "player_name": "Jake",
-              "value": "7",
-              "detail": "7-3"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "7",
-              "detail": "7-3"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "9",
+              "detail": "9-5"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
-              "value": "6",
-              "detail": "6-4"
+              "value": "8",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "jake",
+              "player_name": "Jake",
+              "value": "8",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "8",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "7",
+              "detail": "7-7"
             },
             {
               "player_id": "luke",
               "player_name": "Luke",
-              "value": "6",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "zach",
-              "player_name": "Zach",
-              "value": "6",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
-              "value": "5",
-              "detail": "5-5"
+              "value": "7",
+              "detail": "7-7"
             }
           ]
         },
@@ -8440,40 +8440,40 @@
           "group": "records",
           "entries": [
             {
-              "player_id": "jake",
-              "player_name": "Jake",
-              "value": "70.0%",
-              "detail": "7-3"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "70.0%",
-              "detail": "7-3"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "64.3%",
+              "detail": "9-5"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
-              "value": "60.0%",
-              "detail": "6-4"
+              "value": "57.1%",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "jake",
+              "player_name": "Jake",
+              "value": "57.1%",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "57.1%",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "50.0%",
+              "detail": "7-7"
             },
             {
               "player_id": "luke",
               "player_name": "Luke",
-              "value": "60.0%",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "zach",
-              "player_name": "Zach",
-              "value": "60.0%",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
               "value": "50.0%",
-              "detail": "5-5"
+              "detail": "7-7"
             }
           ]
         },
@@ -8485,38 +8485,38 @@
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "8",
-              "detail": "2-8"
-            },
-            {
-              "player_id": "david",
-              "player_name": "David",
-              "value": "7",
-              "detail": "3-7"
+              "value": "10",
+              "detail": "4-10"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "6",
-              "detail": "4-6"
+              "value": "8",
+              "detail": "6-8"
+            },
+            {
+              "player_id": "david",
+              "player_name": "David",
+              "value": "8",
+              "detail": "6-8"
             },
             {
               "player_id": "derrick",
               "player_name": "Derrick",
-              "value": "6",
-              "detail": "4-6"
+              "value": "7",
+              "detail": "7-7"
             },
             {
-              "player_id": "corey",
-              "player_name": "Corey",
-              "value": "5",
-              "detail": "5-5"
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "7",
+              "detail": "7-7"
             },
             {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "4",
-              "detail": "6-4"
+              "player_id": "zach",
+              "player_name": "Zach",
+              "value": "7",
+              "detail": "7-7"
             }
           ]
         },
@@ -8528,38 +8528,38 @@
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "20.0%",
-              "detail": "2-8"
-            },
-            {
-              "player_id": "david",
-              "player_name": "David",
-              "value": "30.0%",
-              "detail": "3-7"
+              "value": "28.6%",
+              "detail": "4-10"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "40.0%",
-              "detail": "4-6"
+              "value": "42.9%",
+              "detail": "6-8"
+            },
+            {
+              "player_id": "david",
+              "player_name": "David",
+              "value": "42.9%",
+              "detail": "6-8"
             },
             {
               "player_id": "derrick",
               "player_name": "Derrick",
-              "value": "40.0%",
-              "detail": "4-6"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
               "value": "50.0%",
-              "detail": "5-5"
+              "detail": "7-7"
             },
             {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "60.0%",
-              "detail": "6-4"
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "50.0%",
+              "detail": "7-7"
+            },
+            {
+              "player_id": "zach",
+              "player_name": "Zach",
+              "value": "50.0%",
+              "detail": "7-7"
             }
           ]
         },
@@ -8571,38 +8571,38 @@
             {
               "player_id": "jake",
               "player_name": "Jake",
-              "value": "+15.4",
-              "detail": "118.1 PPG / 102.7 PA/G"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "+8.7",
-              "detail": "111.7 PPG / 103.0 PA/G"
-            },
-            {
-              "player_id": "scott",
-              "player_name": "Scott",
-              "value": "+2.7",
-              "detail": "109.5 PPG / 106.8 PA/G"
+              "value": "+10.8",
+              "detail": "114.9 PPG / 104.1 PA/G"
             },
             {
               "player_id": "corey",
               "player_name": "Corey",
-              "value": "+2.5",
-              "detail": "103.2 PPG / 100.6 PA/G"
+              "value": "+5.3",
+              "detail": "104.9 PPG / 99.6 PA/G"
+            },
+            {
+              "player_id": "scott",
+              "player_name": "Scott",
+              "value": "+5.0",
+              "detail": "111.3 PPG / 106.2 PA/G"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "+4.0",
+              "detail": "105.9 PPG / 101.9 PA/G"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
               "value": "+2.2",
-              "detail": "109.6 PPG / 107.4 PA/G"
+              "detail": "110.4 PPG / 108.2 PA/G"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "+1.1",
-              "detail": "109.9 PPG / 108.8 PA/G"
+              "value": "+0.1",
+              "detail": "109.3 PPG / 109.3 PA/G"
             }
           ]
         },
@@ -8616,6 +8616,12 @@
               "player_name": "Scott",
               "value": "+115.8",
               "detail": "197.18–81.40 · Week 10, 2026 vs Chris"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "+73.2",
+              "detail": "156.78–83.56 · Week 14, 2026 vs Luke"
             },
             {
               "player_id": "corey",
@@ -8640,12 +8646,6 @@
               "player_name": "Luke",
               "value": "+63.4",
               "detail": "150.50–87.12 · Week 10, 2026 vs Zach"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "+62.3",
-              "detail": "128.68–66.36 · Week 9, 2026 vs David"
             }
           ]
         },
@@ -8673,22 +8673,22 @@
               "detail": "92.66–91.64 · Week 3, 2026 vs Scott"
             },
             {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "+3.44",
-              "detail": "113.70–110.26 · Week 1, 2026 vs Jake"
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "+1.36",
+              "detail": "81.50–80.14 · Week 11, 2026 vs Wyatt"
             },
             {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "+3.60",
-              "detail": "110.20–106.60 · Week 5, 2026 vs Chris"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "+1.42",
+              "detail": "115.54–114.12 · Week 12, 2026 vs Scott"
             },
             {
-              "player_id": "jake",
-              "player_name": "Jake",
-              "value": "+3.76",
-              "detail": "109.66–105.90 · Week 10, 2026 vs AJ"
+              "player_id": "david",
+              "player_name": "David",
+              "value": "+2.08",
+              "detail": "98.72–96.64 · Week 13, 2026 vs Jake"
             }
           ]
         },
@@ -8702,6 +8702,18 @@
               "player_name": "Wyatt",
               "value": "7",
               "detail": "Week 9, 2026 vs AJ"
+            },
+            {
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "5",
+              "detail": "Week 14, 2026 vs Wyatt"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "5",
+              "detail": "Week 13, 2026 vs Luke"
             },
             {
               "player_id": "chris",
@@ -8720,18 +8732,6 @@
               "player_name": "Luke",
               "value": "4",
               "detail": "Week 7, 2026 vs Scott"
-            },
-            {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "3",
-              "detail": "Week 5, 2026 vs Derrick"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
-              "value": "3",
-              "detail": "Week 3, 2026 vs Scott"
             }
           ]
         },
@@ -8784,6 +8784,12 @@
           "group": "moments",
           "entries": [
             {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "81.50",
+              "detail": "Beat Wyatt 81.50–80.14"
+            },
+            {
               "player_id": "zach",
               "player_name": "Zach",
               "value": "84.98",
@@ -8808,16 +8814,10 @@
               "detail": "Beat Scott 92.66–91.64"
             },
             {
-              "player_id": "zach",
-              "player_name": "Zach",
-              "value": "94.02",
-              "detail": "Beat David 94.02–84.84"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "94.42",
-              "detail": "Beat David 94.42–84.16"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "93.98",
+              "detail": "Beat AJ 93.98–84.20"
             }
           ]
         },
@@ -8827,10 +8827,28 @@
           "group": "moments",
           "entries": [
             {
+              "player_id": "aj",
+              "player_name": "AJ",
+              "value": "122.40",
+              "detail": "Lost to Luke 122.40–140.82"
+            },
+            {
+              "player_id": "zach",
+              "player_name": "Zach",
+              "value": "121.24",
+              "detail": "Lost to David 121.24–136.44"
+            },
+            {
               "player_id": "luke",
               "player_name": "Luke",
               "value": "120.12",
               "detail": "Lost to AJ 120.12–127.60"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "118.86",
+              "detail": "Lost to Zach 118.86–127.22"
             },
             {
               "player_id": "derrick",
@@ -8843,24 +8861,6 @@
               "player_name": "David",
               "value": "116.42",
               "detail": "Lost to Corey 116.42–133.36"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "114.94",
-              "detail": "Lost to Jake 114.94–139.28"
-            },
-            {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "113.08",
-              "detail": "Lost to Wyatt 113.08–167.78"
-            },
-            {
-              "player_id": "derrick",
-              "player_name": "Derrick",
-              "value": "110.90",
-              "detail": "Lost to Luke 110.90–115.52"
             }
           ]
         }
@@ -8875,38 +8875,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "12965.6",
-            "detail": "119 games · 109.0 PPG"
+            "value": "13331.0",
+            "detail": "123 games · 108.4 PPG"
           },
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "12805.8",
-            "detail": "119 games · 107.6 PPG"
+            "value": "13207.4",
+            "detail": "123 games · 107.4 PPG"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
-            "value": "12747.3",
-            "detail": "119 games · 107.1 PPG"
+            "value": "13178.6",
+            "detail": "123 games · 107.1 PPG"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "12597.9",
-            "detail": "119 games · 105.9 PPG"
+            "value": "13061.3",
+            "detail": "123 games · 106.2 PPG"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "12592.2",
-            "detail": "119 games · 105.8 PPG"
+            "value": "13028.8",
+            "detail": "123 games · 105.9 PPG"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "12481.1",
-            "detail": "119 games · 104.9 PPG"
+            "value": "12907.4",
+            "detail": "123 games · 104.9 PPG"
           }
         ]
       },
@@ -8918,38 +8918,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "109.0",
-            "detail": "119 games"
-          },
-          {
-            "player_id": "luke",
-            "player_name": "Luke",
-            "value": "107.6",
-            "detail": "119 games"
+            "value": "108.4",
+            "detail": "123 games"
           },
           {
             "player_id": "chris",
             "player_name": "Chris",
-            "value": "107.5",
-            "detail": "79 games"
+            "value": "107.8",
+            "detail": "83 games"
+          },
+          {
+            "player_id": "luke",
+            "player_name": "Luke",
+            "value": "107.4",
+            "detail": "123 games"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
             "value": "107.1",
-            "detail": "119 games"
-          },
-          {
-            "player_id": "derrick",
-            "player_name": "Derrick",
-            "value": "106.2",
-            "detail": "105 games"
+            "detail": "123 games"
           },
           {
             "player_id": "david",
             "player_name": "David",
-            "value": "106.0",
-            "detail": "37 games"
+            "value": "107.0",
+            "detail": "41 games"
+          },
+          {
+            "player_id": "derrick",
+            "player_name": "Derrick",
+            "value": "106.3",
+            "detail": "109 games"
           }
         ]
       },
@@ -9016,8 +9016,8 @@
           {
             "player_id": "jake",
             "player_name": "Jake",
-            "value": "103.0",
-            "detail": "119 games"
+            "value": "103.1",
+            "detail": "123 games"
           },
           {
             "player_id": "steve",
@@ -9029,7 +9029,7 @@
             "player_id": "zach",
             "player_name": "Zach",
             "value": "104.9",
-            "detail": "119 games"
+            "detail": "123 games"
           },
           {
             "player_id": "kelly",
@@ -9090,38 +9090,38 @@
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "12680.5",
-            "detail": "106.6 PA/G"
+            "value": "13172.4",
+            "detail": "107.1 PA/G"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
-            "value": "12604.7",
-            "detail": "105.9 PA/G"
-          },
-          {
-            "player_id": "jake",
-            "player_name": "Jake",
-            "value": "12408.5",
-            "detail": "104.3 PA/G"
-          },
-          {
-            "player_id": "scott",
-            "player_name": "Scott",
-            "value": "12391.1",
-            "detail": "104.1 PA/G"
+            "value": "13046.0",
+            "detail": "106.1 PA/G"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "12382.5",
-            "detail": "104.0 PA/G"
+            "value": "12862.8",
+            "detail": "104.6 PA/G"
+          },
+          {
+            "player_id": "jake",
+            "player_name": "Jake",
+            "value": "12838.6",
+            "detail": "104.4 PA/G"
+          },
+          {
+            "player_id": "scott",
+            "player_name": "Scott",
+            "value": "12810.9",
+            "detail": "104.2 PA/G"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "12283.0",
-            "detail": "103.2 PA/G"
+            "value": "12670.7",
+            "detail": "103.0 PA/G"
           }
         ]
       },
@@ -9133,38 +9133,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "73",
-            "detail": "73-46"
+            "value": "74",
+            "detail": "74-49"
           },
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "69",
-            "detail": "69-50"
+            "value": "70",
+            "detail": "70-53"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "64",
-            "detail": "64-55"
-          },
-          {
-            "player_id": "scott",
-            "player_name": "Scott",
-            "value": "62",
-            "detail": "62-57"
+            "value": "65",
+            "detail": "65-58"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "60",
-            "detail": "60-59"
+            "value": "64",
+            "detail": "64-59"
+          },
+          {
+            "player_id": "scott",
+            "player_name": "Scott",
+            "value": "64",
+            "detail": "64-59"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
-            "value": "56",
-            "detail": "56-63"
+            "value": "58",
+            "detail": "58-65"
           }
         ]
       },
@@ -9176,38 +9176,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "61.3%",
-            "detail": "73-46"
+            "value": "60.2%",
+            "detail": "74-49"
           },
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "58.0%",
-            "detail": "69-50"
+            "value": "56.9%",
+            "detail": "70-53"
           },
           {
             "player_id": "david",
             "player_name": "David",
-            "value": "54.1%",
-            "detail": "20-17"
+            "value": "56.1%",
+            "detail": "23-18"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "53.8%",
-            "detail": "64-55"
+            "value": "52.8%",
+            "detail": "65-58"
+          },
+          {
+            "player_id": "corey",
+            "player_name": "Corey",
+            "value": "52.0%",
+            "detail": "64-59"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "52.1%",
-            "detail": "62-57"
-          },
-          {
-            "player_id": "kelly",
-            "player_name": "Kelly",
-            "value": "51.5%",
-            "detail": "35-33"
+            "value": "52.0%",
+            "detail": "64-59"
           }
         ]
       },
@@ -9217,16 +9217,16 @@
         "group": "records",
         "entries": [
           {
-            "player_id": "aj",
-            "player_name": "AJ",
-            "value": "63",
-            "detail": "56-63"
-          },
-          {
             "player_id": "jake",
             "player_name": "Jake",
-            "value": "63",
-            "detail": "56-63"
+            "value": "66",
+            "detail": "57-66"
+          },
+          {
+            "player_id": "aj",
+            "player_name": "AJ",
+            "value": "65",
+            "detail": "58-65"
           },
           {
             "player_id": "jared",
@@ -9238,19 +9238,19 @@
             "player_id": "corey",
             "player_name": "Corey",
             "value": "59",
-            "detail": "60-59"
+            "detail": "64-59"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "57",
-            "detail": "62-57"
+            "value": "59",
+            "detail": "64-59"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "55",
-            "detail": "64-55"
+            "value": "58",
+            "detail": "65-58"
           }
         ]
       },
@@ -9278,22 +9278,22 @@
             "detail": "37-45"
           },
           {
-            "player_id": "aj",
-            "player_name": "AJ",
-            "value": "47.1%",
-            "detail": "56-63"
-          },
-          {
             "player_id": "jake",
             "player_name": "Jake",
-            "value": "47.1%",
-            "detail": "56-63"
+            "value": "46.3%",
+            "detail": "57-66"
           },
           {
-            "player_id": "corey",
-            "player_name": "Corey",
-            "value": "50.4%",
-            "detail": "60-59"
+            "player_id": "aj",
+            "player_name": "AJ",
+            "value": "47.2%",
+            "detail": "58-65"
+          },
+          {
+            "player_id": "chris",
+            "player_name": "Chris",
+            "value": "50.6%",
+            "detail": "42-41"
           }
         ]
       },
@@ -9305,38 +9305,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "+6.2",
-            "detail": "109.0 PPG / 102.8 PA/G"
+            "value": "+5.7",
+            "detail": "108.4 PPG / 102.7 PA/G"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "+2.6",
-            "detail": "105.8 PPG / 103.2 PA/G"
+            "value": "+2.9",
+            "detail": "105.9 PPG / 103.0 PA/G"
           },
           {
             "player_id": "chris",
             "player_name": "Chris",
             "value": "+2.5",
-            "detail": "107.5 PPG / 105.0 PA/G"
-          },
-          {
-            "player_id": "david",
-            "player_name": "David",
-            "value": "+1.8",
-            "detail": "106.0 PPG / 104.2 PA/G"
-          },
-          {
-            "player_id": "scott",
-            "player_name": "Scott",
-            "value": "+1.7",
-            "detail": "105.9 PPG / 104.1 PA/G"
+            "detail": "107.8 PPG / 105.2 PA/G"
           },
           {
             "player_id": "derrick",
             "player_name": "Derrick",
-            "value": "+1.6",
-            "detail": "106.2 PPG / 104.5 PA/G"
+            "value": "+2.2",
+            "detail": "106.3 PPG / 104.1 PA/G"
+          },
+          {
+            "player_id": "david",
+            "player_name": "David",
+            "value": "+2.1",
+            "detail": "107.0 PPG / 104.9 PA/G"
+          },
+          {
+            "player_id": "scott",
+            "player_name": "Scott",
+            "value": "+2.0",
+            "detail": "106.2 PPG / 104.2 PA/G"
           }
         ]
       },
@@ -15473,38 +15473,38 @@
             {
               "player_id": "jake",
               "player_name": "Jake",
-              "value": "1180.9",
-              "detail": "10 games · 118.1 PPG"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "1117.3",
-              "detail": "10 games · 111.7 PPG"
-            },
-            {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "1108.9",
-              "detail": "10 games · 110.9 PPG"
-            },
-            {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "1099.0",
-              "detail": "10 games · 109.9 PPG"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "1096.3",
-              "detail": "10 games · 109.6 PPG"
+              "value": "1608.3",
+              "detail": "14 games · 114.9 PPG"
             },
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "1094.8",
-              "detail": "10 games · 109.5 PPG"
+              "value": "1558.1",
+              "detail": "14 games · 111.3 PPG"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "1545.6",
+              "detail": "14 games · 110.4 PPG"
+            },
+            {
+              "player_id": "aj",
+              "player_name": "AJ",
+              "value": "1530.3",
+              "detail": "14 games · 109.3 PPG"
+            },
+            {
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "1510.5",
+              "detail": "14 games · 107.9 PPG"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "1491.7",
+              "detail": "14 games · 106.5 PPG"
             }
           ]
         },
@@ -15516,38 +15516,38 @@
             {
               "player_id": "jake",
               "player_name": "Jake",
-              "value": "118.1",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "111.7",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "110.9",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "109.9",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "109.6",
-              "detail": "10 games"
+              "value": "114.9",
+              "detail": "14 games"
             },
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "109.5",
-              "detail": "10 games"
+              "value": "111.3",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "110.4",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "aj",
+              "player_name": "AJ",
+              "value": "109.3",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "107.9",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "106.5",
+              "detail": "14 games"
             }
           ]
         },
@@ -15575,6 +15575,12 @@
               "detail": "Week 5, 2026 vs Derrick"
             },
             {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "156.8",
+              "detail": "Week 14, 2026 vs Luke"
+            },
+            {
               "player_id": "corey",
               "player_name": "Corey",
               "value": "154.0",
@@ -15585,12 +15591,6 @@
               "player_name": "Luke",
               "value": "150.5",
               "detail": "Week 10, 2026 vs Zach"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "149.9",
-              "detail": "Week 2, 2026 vs Wyatt"
             }
           ]
         },
@@ -15602,38 +15602,38 @@
             {
               "player_id": "david",
               "player_name": "David",
-              "value": "90.0",
-              "detail": "10 games"
+              "value": "97.3",
+              "detail": "14 games"
             },
             {
               "player_id": "zach",
               "player_name": "Zach",
-              "value": "97.8",
-              "detail": "10 games"
+              "value": "100.3",
+              "detail": "14 games"
             },
             {
               "player_id": "corey",
               "player_name": "Corey",
-              "value": "103.2",
-              "detail": "10 games"
+              "value": "104.9",
+              "detail": "14 games"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "105.9",
+              "detail": "14 games"
             },
             {
               "player_id": "derrick",
               "player_name": "Derrick",
-              "value": "105.3",
-              "detail": "10 games"
+              "value": "106.5",
+              "detail": "14 games"
             },
             {
-              "player_id": "scott",
-              "player_name": "Scott",
-              "value": "109.5",
-              "detail": "10 games"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "109.6",
-              "detail": "10 games"
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "107.9",
+              "detail": "14 games"
             }
           ]
         },
@@ -15688,38 +15688,38 @@
             {
               "player_id": "luke",
               "player_name": "Luke",
-              "value": "1185.9",
-              "detail": "118.6 PA/G"
-            },
-            {
-              "player_id": "derrick",
-              "player_name": "Derrick",
-              "value": "1143.0",
-              "detail": "114.3 PA/G"
+              "value": "1677.8",
+              "detail": "119.8 PA/G"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "1088.3",
-              "detail": "108.8 PA/G"
+              "value": "1529.6",
+              "detail": "109.3 PA/G"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
-              "value": "1074.0",
-              "detail": "107.4 PA/G"
+              "value": "1514.8",
+              "detail": "108.2 PA/G"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "1514.2",
+              "detail": "108.2 PA/G"
             },
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "1067.7",
-              "detail": "106.8 PA/G"
+              "value": "1487.4",
+              "detail": "106.2 PA/G"
             },
             {
               "player_id": "david",
               "player_name": "David",
-              "value": "1043.6",
-              "detail": "104.4 PA/G"
+              "value": "1486.9",
+              "detail": "106.2 PA/G"
             }
           ]
         },
@@ -15729,40 +15729,40 @@
           "group": "records",
           "entries": [
             {
-              "player_id": "jake",
-              "player_name": "Jake",
-              "value": "7",
-              "detail": "7-3"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "7",
-              "detail": "7-3"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "9",
+              "detail": "9-5"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
-              "value": "6",
-              "detail": "6-4"
+              "value": "8",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "jake",
+              "player_name": "Jake",
+              "value": "8",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "8",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "7",
+              "detail": "7-7"
             },
             {
               "player_id": "luke",
               "player_name": "Luke",
-              "value": "6",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "zach",
-              "player_name": "Zach",
-              "value": "6",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
-              "value": "5",
-              "detail": "5-5"
+              "value": "7",
+              "detail": "7-7"
             }
           ]
         },
@@ -15772,40 +15772,40 @@
           "group": "records",
           "entries": [
             {
-              "player_id": "jake",
-              "player_name": "Jake",
-              "value": "70.0%",
-              "detail": "7-3"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "70.0%",
-              "detail": "7-3"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "64.3%",
+              "detail": "9-5"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
-              "value": "60.0%",
-              "detail": "6-4"
+              "value": "57.1%",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "jake",
+              "player_name": "Jake",
+              "value": "57.1%",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "57.1%",
+              "detail": "8-6"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "50.0%",
+              "detail": "7-7"
             },
             {
               "player_id": "luke",
               "player_name": "Luke",
-              "value": "60.0%",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "zach",
-              "player_name": "Zach",
-              "value": "60.0%",
-              "detail": "6-4"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
               "value": "50.0%",
-              "detail": "5-5"
+              "detail": "7-7"
             }
           ]
         },
@@ -15817,38 +15817,38 @@
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "8",
-              "detail": "2-8"
-            },
-            {
-              "player_id": "david",
-              "player_name": "David",
-              "value": "7",
-              "detail": "3-7"
+              "value": "10",
+              "detail": "4-10"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "6",
-              "detail": "4-6"
+              "value": "8",
+              "detail": "6-8"
+            },
+            {
+              "player_id": "david",
+              "player_name": "David",
+              "value": "8",
+              "detail": "6-8"
             },
             {
               "player_id": "derrick",
               "player_name": "Derrick",
-              "value": "6",
-              "detail": "4-6"
+              "value": "7",
+              "detail": "7-7"
             },
             {
-              "player_id": "corey",
-              "player_name": "Corey",
-              "value": "5",
-              "detail": "5-5"
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "7",
+              "detail": "7-7"
             },
             {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "4",
-              "detail": "6-4"
+              "player_id": "zach",
+              "player_name": "Zach",
+              "value": "7",
+              "detail": "7-7"
             }
           ]
         },
@@ -15860,38 +15860,38 @@
             {
               "player_id": "scott",
               "player_name": "Scott",
-              "value": "20.0%",
-              "detail": "2-8"
-            },
-            {
-              "player_id": "david",
-              "player_name": "David",
-              "value": "30.0%",
-              "detail": "3-7"
+              "value": "28.6%",
+              "detail": "4-10"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "40.0%",
-              "detail": "4-6"
+              "value": "42.9%",
+              "detail": "6-8"
+            },
+            {
+              "player_id": "david",
+              "player_name": "David",
+              "value": "42.9%",
+              "detail": "6-8"
             },
             {
               "player_id": "derrick",
               "player_name": "Derrick",
-              "value": "40.0%",
-              "detail": "4-6"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
               "value": "50.0%",
-              "detail": "5-5"
+              "detail": "7-7"
             },
             {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "60.0%",
-              "detail": "6-4"
+              "player_id": "luke",
+              "player_name": "Luke",
+              "value": "50.0%",
+              "detail": "7-7"
+            },
+            {
+              "player_id": "zach",
+              "player_name": "Zach",
+              "value": "50.0%",
+              "detail": "7-7"
             }
           ]
         },
@@ -15903,38 +15903,38 @@
             {
               "player_id": "jake",
               "player_name": "Jake",
-              "value": "+15.4",
-              "detail": "118.1 PPG / 102.7 PA/G"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "+8.7",
-              "detail": "111.7 PPG / 103.0 PA/G"
-            },
-            {
-              "player_id": "scott",
-              "player_name": "Scott",
-              "value": "+2.7",
-              "detail": "109.5 PPG / 106.8 PA/G"
+              "value": "+10.8",
+              "detail": "114.9 PPG / 104.1 PA/G"
             },
             {
               "player_id": "corey",
               "player_name": "Corey",
-              "value": "+2.5",
-              "detail": "103.2 PPG / 100.6 PA/G"
+              "value": "+5.3",
+              "detail": "104.9 PPG / 99.6 PA/G"
+            },
+            {
+              "player_id": "scott",
+              "player_name": "Scott",
+              "value": "+5.0",
+              "detail": "111.3 PPG / 106.2 PA/G"
+            },
+            {
+              "player_id": "wyatt",
+              "player_name": "Wyatt",
+              "value": "+4.0",
+              "detail": "105.9 PPG / 101.9 PA/G"
             },
             {
               "player_id": "chris",
               "player_name": "Chris",
               "value": "+2.2",
-              "detail": "109.6 PPG / 107.4 PA/G"
+              "detail": "110.4 PPG / 108.2 PA/G"
             },
             {
               "player_id": "aj",
               "player_name": "AJ",
-              "value": "+1.1",
-              "detail": "109.9 PPG / 108.8 PA/G"
+              "value": "+0.1",
+              "detail": "109.3 PPG / 109.3 PA/G"
             }
           ]
         },
@@ -15948,6 +15948,12 @@
               "player_name": "Scott",
               "value": "+115.8",
               "detail": "197.18–81.40 · Week 10, 2026 vs Chris"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "+73.2",
+              "detail": "156.78–83.56 · Week 14, 2026 vs Luke"
             },
             {
               "player_id": "corey",
@@ -15972,12 +15978,6 @@
               "player_name": "Luke",
               "value": "+63.4",
               "detail": "150.50–87.12 · Week 10, 2026 vs Zach"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "+62.3",
-              "detail": "128.68–66.36 · Week 9, 2026 vs David"
             }
           ]
         },
@@ -16005,22 +16005,22 @@
               "detail": "92.66–91.64 · Week 3, 2026 vs Scott"
             },
             {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "+3.44",
-              "detail": "113.70–110.26 · Week 1, 2026 vs Jake"
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "+1.36",
+              "detail": "81.50–80.14 · Week 11, 2026 vs Wyatt"
             },
             {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "+3.60",
-              "detail": "110.20–106.60 · Week 5, 2026 vs Chris"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "+1.42",
+              "detail": "115.54–114.12 · Week 12, 2026 vs Scott"
             },
             {
-              "player_id": "jake",
-              "player_name": "Jake",
-              "value": "+3.76",
-              "detail": "109.66–105.90 · Week 10, 2026 vs AJ"
+              "player_id": "david",
+              "player_name": "David",
+              "value": "+2.08",
+              "detail": "98.72–96.64 · Week 13, 2026 vs Jake"
             }
           ]
         },
@@ -16034,6 +16034,18 @@
               "player_name": "Wyatt",
               "value": "7",
               "detail": "Week 9, 2026 vs AJ"
+            },
+            {
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "5",
+              "detail": "Week 14, 2026 vs Wyatt"
+            },
+            {
+              "player_id": "derrick",
+              "player_name": "Derrick",
+              "value": "5",
+              "detail": "Week 13, 2026 vs Luke"
             },
             {
               "player_id": "chris",
@@ -16052,18 +16064,6 @@
               "player_name": "Luke",
               "value": "4",
               "detail": "Week 7, 2026 vs Scott"
-            },
-            {
-              "player_id": "aj",
-              "player_name": "AJ",
-              "value": "3",
-              "detail": "Week 5, 2026 vs Derrick"
-            },
-            {
-              "player_id": "corey",
-              "player_name": "Corey",
-              "value": "3",
-              "detail": "Week 3, 2026 vs Scott"
             }
           ]
         },
@@ -16116,6 +16116,12 @@
           "group": "moments",
           "entries": [
             {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "81.50",
+              "detail": "Beat Wyatt 81.50–80.14"
+            },
+            {
               "player_id": "zach",
               "player_name": "Zach",
               "value": "84.98",
@@ -16140,16 +16146,10 @@
               "detail": "Beat Scott 92.66–91.64"
             },
             {
-              "player_id": "zach",
-              "player_name": "Zach",
-              "value": "94.02",
-              "detail": "Beat David 94.02–84.84"
-            },
-            {
-              "player_id": "wyatt",
-              "player_name": "Wyatt",
-              "value": "94.42",
-              "detail": "Beat David 94.42–84.16"
+              "player_id": "corey",
+              "player_name": "Corey",
+              "value": "93.98",
+              "detail": "Beat AJ 93.98–84.20"
             }
           ]
         },
@@ -16159,10 +16159,28 @@
           "group": "moments",
           "entries": [
             {
+              "player_id": "aj",
+              "player_name": "AJ",
+              "value": "122.40",
+              "detail": "Lost to Luke 122.40–140.82"
+            },
+            {
+              "player_id": "zach",
+              "player_name": "Zach",
+              "value": "121.24",
+              "detail": "Lost to David 121.24–136.44"
+            },
+            {
               "player_id": "luke",
               "player_name": "Luke",
               "value": "120.12",
               "detail": "Lost to AJ 120.12–127.60"
+            },
+            {
+              "player_id": "chris",
+              "player_name": "Chris",
+              "value": "118.86",
+              "detail": "Lost to Zach 118.86–127.22"
             },
             {
               "player_id": "derrick",
@@ -16175,24 +16193,6 @@
               "player_name": "David",
               "value": "116.42",
               "detail": "Lost to Corey 116.42–133.36"
-            },
-            {
-              "player_id": "chris",
-              "player_name": "Chris",
-              "value": "114.94",
-              "detail": "Lost to Jake 114.94–139.28"
-            },
-            {
-              "player_id": "luke",
-              "player_name": "Luke",
-              "value": "113.08",
-              "detail": "Lost to Wyatt 113.08–167.78"
-            },
-            {
-              "player_id": "derrick",
-              "player_name": "Derrick",
-              "value": "110.90",
-              "detail": "Lost to Luke 110.90–115.52"
             }
           ]
         }
@@ -16207,38 +16207,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "12965.6",
-            "detail": "119 games · 109.0 PPG"
+            "value": "13331.0",
+            "detail": "123 games · 108.4 PPG"
           },
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "12805.8",
-            "detail": "119 games · 107.6 PPG"
+            "value": "13207.4",
+            "detail": "123 games · 107.4 PPG"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
-            "value": "12747.3",
-            "detail": "119 games · 107.1 PPG"
+            "value": "13178.6",
+            "detail": "123 games · 107.1 PPG"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "12597.9",
-            "detail": "119 games · 105.9 PPG"
+            "value": "13061.3",
+            "detail": "123 games · 106.2 PPG"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "12592.2",
-            "detail": "119 games · 105.8 PPG"
+            "value": "13028.8",
+            "detail": "123 games · 105.9 PPG"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "12481.1",
-            "detail": "119 games · 104.9 PPG"
+            "value": "12907.4",
+            "detail": "123 games · 104.9 PPG"
           }
         ]
       },
@@ -16250,38 +16250,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "109.0",
-            "detail": "119 games"
-          },
-          {
-            "player_id": "luke",
-            "player_name": "Luke",
-            "value": "107.6",
-            "detail": "119 games"
+            "value": "108.4",
+            "detail": "123 games"
           },
           {
             "player_id": "chris",
             "player_name": "Chris",
-            "value": "107.5",
-            "detail": "79 games"
+            "value": "107.8",
+            "detail": "83 games"
+          },
+          {
+            "player_id": "luke",
+            "player_name": "Luke",
+            "value": "107.4",
+            "detail": "123 games"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
             "value": "107.1",
-            "detail": "119 games"
-          },
-          {
-            "player_id": "derrick",
-            "player_name": "Derrick",
-            "value": "106.2",
-            "detail": "105 games"
+            "detail": "123 games"
           },
           {
             "player_id": "david",
             "player_name": "David",
-            "value": "106.0",
-            "detail": "37 games"
+            "value": "107.0",
+            "detail": "41 games"
+          },
+          {
+            "player_id": "derrick",
+            "player_name": "Derrick",
+            "value": "106.3",
+            "detail": "109 games"
           }
         ]
       },
@@ -16336,38 +16336,38 @@
           {
             "player_id": "jake",
             "player_name": "Jake",
-            "value": "103.0",
-            "detail": "119 games"
+            "value": "103.1",
+            "detail": "123 games"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
             "value": "104.9",
-            "detail": "119 games"
+            "detail": "123 games"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "105.8",
-            "detail": "119 games"
+            "value": "105.9",
+            "detail": "123 games"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "105.9",
-            "detail": "119 games"
-          },
-          {
-            "player_id": "david",
-            "player_name": "David",
-            "value": "106.0",
-            "detail": "37 games"
+            "value": "106.2",
+            "detail": "123 games"
           },
           {
             "player_id": "derrick",
             "player_name": "Derrick",
-            "value": "106.2",
-            "detail": "105 games"
+            "value": "106.3",
+            "detail": "109 games"
+          },
+          {
+            "player_id": "david",
+            "player_name": "David",
+            "value": "107.0",
+            "detail": "41 games"
           }
         ]
       },
@@ -16422,38 +16422,38 @@
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "12680.5",
-            "detail": "106.6 PA/G"
+            "value": "13172.4",
+            "detail": "107.1 PA/G"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
-            "value": "12604.7",
-            "detail": "105.9 PA/G"
-          },
-          {
-            "player_id": "jake",
-            "player_name": "Jake",
-            "value": "12408.5",
-            "detail": "104.3 PA/G"
-          },
-          {
-            "player_id": "scott",
-            "player_name": "Scott",
-            "value": "12391.1",
-            "detail": "104.1 PA/G"
+            "value": "13046.0",
+            "detail": "106.1 PA/G"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "12382.5",
-            "detail": "104.0 PA/G"
+            "value": "12862.8",
+            "detail": "104.6 PA/G"
+          },
+          {
+            "player_id": "jake",
+            "player_name": "Jake",
+            "value": "12838.6",
+            "detail": "104.4 PA/G"
+          },
+          {
+            "player_id": "scott",
+            "player_name": "Scott",
+            "value": "12810.9",
+            "detail": "104.2 PA/G"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "12283.0",
-            "detail": "103.2 PA/G"
+            "value": "12670.7",
+            "detail": "103.0 PA/G"
           }
         ]
       },
@@ -16465,38 +16465,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "73",
-            "detail": "73-46"
+            "value": "74",
+            "detail": "74-49"
           },
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "69",
-            "detail": "69-50"
+            "value": "70",
+            "detail": "70-53"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "64",
-            "detail": "64-55"
-          },
-          {
-            "player_id": "scott",
-            "player_name": "Scott",
-            "value": "62",
-            "detail": "62-57"
+            "value": "65",
+            "detail": "65-58"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "60",
-            "detail": "60-59"
+            "value": "64",
+            "detail": "64-59"
+          },
+          {
+            "player_id": "scott",
+            "player_name": "Scott",
+            "value": "64",
+            "detail": "64-59"
           },
           {
             "player_id": "aj",
             "player_name": "AJ",
-            "value": "56",
-            "detail": "56-63"
+            "value": "58",
+            "detail": "58-65"
           }
         ]
       },
@@ -16508,38 +16508,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "61.3%",
-            "detail": "73-46"
+            "value": "60.2%",
+            "detail": "74-49"
           },
           {
             "player_id": "luke",
             "player_name": "Luke",
-            "value": "58.0%",
-            "detail": "69-50"
+            "value": "56.9%",
+            "detail": "70-53"
           },
           {
             "player_id": "david",
             "player_name": "David",
-            "value": "54.1%",
-            "detail": "20-17"
+            "value": "56.1%",
+            "detail": "23-18"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "53.8%",
-            "detail": "64-55"
+            "value": "52.8%",
+            "detail": "65-58"
+          },
+          {
+            "player_id": "corey",
+            "player_name": "Corey",
+            "value": "52.0%",
+            "detail": "64-59"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "52.1%",
-            "detail": "62-57"
-          },
-          {
-            "player_id": "chris",
-            "player_name": "Chris",
-            "value": "50.6%",
-            "detail": "40-39"
+            "value": "52.0%",
+            "detail": "64-59"
           }
         ]
       },
@@ -16549,40 +16549,40 @@
         "group": "records",
         "entries": [
           {
-            "player_id": "aj",
-            "player_name": "AJ",
-            "value": "63",
-            "detail": "56-63"
-          },
-          {
             "player_id": "jake",
             "player_name": "Jake",
-            "value": "63",
-            "detail": "56-63"
+            "value": "66",
+            "detail": "57-66"
+          },
+          {
+            "player_id": "aj",
+            "player_name": "AJ",
+            "value": "65",
+            "detail": "58-65"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
             "value": "59",
-            "detail": "60-59"
+            "detail": "64-59"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "57",
-            "detail": "62-57"
+            "value": "59",
+            "detail": "64-59"
           },
           {
             "player_id": "zach",
             "player_name": "Zach",
-            "value": "55",
-            "detail": "64-55"
+            "value": "58",
+            "detail": "65-58"
           },
           {
             "player_id": "derrick",
             "player_name": "Derrick",
-            "value": "52",
-            "detail": "53-52"
+            "value": "53",
+            "detail": "56-53"
           }
         ]
       },
@@ -16592,40 +16592,40 @@
         "group": "records",
         "entries": [
           {
-            "player_id": "aj",
-            "player_name": "AJ",
-            "value": "47.1%",
-            "detail": "56-63"
-          },
-          {
             "player_id": "jake",
             "player_name": "Jake",
-            "value": "47.1%",
-            "detail": "56-63"
+            "value": "46.3%",
+            "detail": "57-66"
           },
           {
-            "player_id": "corey",
-            "player_name": "Corey",
-            "value": "50.4%",
-            "detail": "60-59"
-          },
-          {
-            "player_id": "derrick",
-            "player_name": "Derrick",
-            "value": "50.5%",
-            "detail": "53-52"
+            "player_id": "aj",
+            "player_name": "AJ",
+            "value": "47.2%",
+            "detail": "58-65"
           },
           {
             "player_id": "chris",
             "player_name": "Chris",
             "value": "50.6%",
-            "detail": "40-39"
+            "detail": "42-41"
+          },
+          {
+            "player_id": "derrick",
+            "player_name": "Derrick",
+            "value": "51.4%",
+            "detail": "56-53"
+          },
+          {
+            "player_id": "corey",
+            "player_name": "Corey",
+            "value": "52.0%",
+            "detail": "64-59"
           },
           {
             "player_id": "scott",
             "player_name": "Scott",
-            "value": "52.1%",
-            "detail": "62-57"
+            "value": "52.0%",
+            "detail": "64-59"
           }
         ]
       },
@@ -16637,38 +16637,38 @@
           {
             "player_id": "wyatt",
             "player_name": "Wyatt",
-            "value": "+6.2",
-            "detail": "109.0 PPG / 102.8 PA/G"
+            "value": "+5.7",
+            "detail": "108.4 PPG / 102.7 PA/G"
           },
           {
             "player_id": "corey",
             "player_name": "Corey",
-            "value": "+2.6",
-            "detail": "105.8 PPG / 103.2 PA/G"
+            "value": "+2.9",
+            "detail": "105.9 PPG / 103.0 PA/G"
           },
           {
             "player_id": "chris",
             "player_name": "Chris",
             "value": "+2.5",
-            "detail": "107.5 PPG / 105.0 PA/G"
-          },
-          {
-            "player_id": "david",
-            "player_name": "David",
-            "value": "+1.8",
-            "detail": "106.0 PPG / 104.2 PA/G"
-          },
-          {
-            "player_id": "scott",
-            "player_name": "Scott",
-            "value": "+1.7",
-            "detail": "105.9 PPG / 104.1 PA/G"
+            "detail": "107.8 PPG / 105.2 PA/G"
           },
           {
             "player_id": "derrick",
             "player_name": "Derrick",
-            "value": "+1.6",
-            "detail": "106.2 PPG / 104.5 PA/G"
+            "value": "+2.2",
+            "detail": "106.3 PPG / 104.1 PA/G"
+          },
+          {
+            "player_id": "david",
+            "player_name": "David",
+            "value": "+2.1",
+            "detail": "107.0 PPG / 104.9 PA/G"
+          },
+          {
+            "player_id": "scott",
+            "player_name": "Scott",
+            "value": "+2.0",
+            "detail": "106.2 PPG / 104.2 PA/G"
           }
         ]
       },
